@@ -1,0 +1,9 @@
+{
+    "scripts": {
+        "minify": "terser src/tabku.js -o tabku.min.js && csso src/tabku.css -o tabku.min.css"
+    },
+    "dependencies": {
+        "csso-cli": "4.0.2",
+        "terser": "5.48.0"
+    }
+}
