@@ -4,6 +4,36 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Tabku</title>
+        <link rel="stylesheet" href="./src/tabku.css" />
+        <style>
+            .tabku--active a {
+                color: red;
+                font-weight: 700;
+            }
+        </style>
     </head>
-    <body></body>
+    <body>
+        <ul id="tabs">
+            <!-- Tab -->
+            <li>
+                <a href="#tab1">Tab 1</a>
+            </li>
+            <li>
+                <a href="#tab2">Tab 2</a>
+            </li>
+            <li>
+                <a href="#tab3">Tab 3</a>
+            </li>
+        </ul>
+
+        <!-- Panels -->
+        <div id="tab1">Tab1 Content</div>
+        <div id="tab2">Tab2 Content</div>
+        <div id="tab3">Tab3 Content</div>
+
+        <script src="./src/tabku.js"></script>
+        <script>
+            const tabs = new Tabku("#tabs");
+        </script>
+    </body>
 </html>
